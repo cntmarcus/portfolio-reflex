@@ -23,27 +23,42 @@ Pré-requisitos
 • Python 3.11 ou superior instalado
 • Git
 
-Passo a passo
 
-1. Clone o repositório:bash
-git clone https://github.com/cntmarcus/NOME-DO-REPOSITORIO.git
-cd NOME-DO-REPOSITORIO
-Use o código com cuidado.
-2. Crie e ative um ambiente virtual:bash
-python -m venv .venv
-# Linux/macOS:
-source .venv/bin/activate
-# Windows:
-.venv\Scripts\activate
-Use o código com cuidado.
-3. Instale as dependências:bash
-pip install -r requirements.txt
-Use o código com cuidado.
-4. Inicie a aplicação:bash
-reflex run
-Use o código com cuidado.
-A interface ficará disponível em http://localhost:3000.
+### Passo a passo
 
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/cntmarcus/portfolio-reflex
+   cd portfolio-reflex
+   ```
+
+2. **Crie e ative um ambiente virtual no Python:**
+   ```bash
+   python -m venv .venv
+    ```
+
+3. **Ative o ambiente virtual:**
+  
+    ### Linux/macOS:
+    ```bash
+    source .venv/bin/activate
+    ```
+  
+    ### Windows:
+     ```bash
+     .venv\Scripts\activate
+     ```
+
+4. **Instale as dependências:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. **Inicie a aplicação:**
+   ```bash
+   reflex run
+   ```
+   A interface ficará disponível em `http://localhost:3000`.
 
 #### 🤝 Contatos:
 
@@ -56,5 +71,5 @@ A interface ficará disponível em http://localhost:3000.
 • On-line: https://meu-portifolio-silver-sun.reflex.run/
 
 
-Desenvolvido por Marcus Vinicius 
+Desenvolvido por Marcus Vinicius Canet Miranda.
 
