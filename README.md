@@ -1,75 +1,127 @@
-🚀 Portfólio — Marcus Vinicius | Backend Developer
+# 🚀 Portfolio Reflex — Marcus Vinicius
 
-Portfólio pessoal desenvolvido inteiramente em Python utilizando o framework Reflex, criado para centralizar meus projetos de Engenharia de Software, APIs, sistemas distribuídos e minha stack técnica.
-🔗 Acesse online: meu-portifolio-silver-sun.reflex.run
+Aplicação web desenvolvida inteiramente em **Python**, utilizando o framework **Reflex**. O projeto foi criado para centralizar e apresentar projetos de Engenharia de Software, desenvolvimento backend, APIs REST e sistemas distribuídos.
 
-🛠 Tecnologias Utilizadas
+🌐 **Acesse a aplicação:** [Portfolio Reflex](https://meu-portifolio-silver-sun.reflex.run/)
 
-• Linguagem: Python 3.11+
-• Framework Web: Reflex
-• Deploy: Reflex Cloud
+---
 
-📂 Projetos em Destaque no Portfólio
+## 🛠️ Tecnologias Utilizadas
 
-• SitePulse: Plataforma SaaS distribuída para monitoramento de uptime e latência em tempo real com workers concorrentes em Go, API em FastAPI, PostgreSQL, Redis Pub/Sub e Docker Compose.
-• API Delivery: Sistema backend em Python e FastAPI para gestão de pedidos, validação de payloads JSON e controle de estoque em tempo real.
-• HardwarePulse: Pipeline automatizado em Python para telemetria e monitoramento de recursos do sistema (CPU, RAM e disco).
+- **Python 3.11+:** Linguagem utilizada no desenvolvimento.
+- **Reflex:** Framework Python para construção da aplicação web.
+- **Reflex Cloud:** Plataforma utilizada para hospedagem e deploy.
 
-💻 Como Executar Localmente
+---
 
+## 📂 Projetos Apresentados
 
-Pré-requisitos
+### SitePulse
+Plataforma SaaS distribuída para monitoramento de uptime e latência em tempo real.
 
-• Python 3.11 ou superior instalado
-• Git
+- Workers concorrentes desenvolvidos em Go.
+- API backend com FastAPI.
+- PostgreSQL para persistência de dados.
+- Redis Pub/Sub para comunicação entre componentes.
+- Docker Compose para orquestração dos serviços.
 
+### API Delivery
+Sistema backend desenvolvido em Python e FastAPI para gerenciamento de pedidos e operações de delivery.
 
-### Passo a passo
+- Validação de payloads JSON.
+- Gerenciamento de pedidos.
+- Controle de estoque em tempo real.
 
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com/cntmarcus/portfolio-reflex
-   cd portfolio-reflex
-   ```
+### HardwarePulse
+Pipeline automatizado em Python para coleta de telemetria e monitoramento de recursos computacionais.
 
-2. **Crie o ambiente virtual no Python pelo Terminal usando este código:**
-   ```bash
-   python -m venv .venv
-    ```
+- Monitoramento de CPU.
+- Monitoramento de memória RAM.
+- Monitoramento de armazenamento.
 
-3. **Ative o ambiente virtual:**
-  
-    ### Linux/macOS:
-    ```bash
-    source .venv/bin/activate
-    ```
-  
-    ### Windows:
-     ```bash
-     .venv\Scripts\activate
-     ```
+---
 
-4. **Instale as dependências:**
-   ```bash
-   pip install -r requirements.txt
-   ```
+## 💻 Como Executar Localmente
 
-5. **Inicie a aplicação:**
-   ```bash
-   reflex run
-   ```
-   A interface ficará disponível em `http://localhost:3000`.
+### Pré-requisitos
 
-#### 🤝 Contatos:
+- Python 3.11 ou superior.
+- Git instalado.
+- Pip (gerenciador de pacotes do Python).
 
-• LinkedIn: https://www.linkedin.com/in/marcus-o-dev/
+### 1. Clone o repositório
 
-• GitHub: https://github.com/cntmarcus
+```bash
+git clone https://github.com/cntmarcus/portfolio-reflex.git
+```
 
-• E-mail: https://mail.google.com/mail/?view=cm&fs=1&to=marcusviniciuscanet77@gmail.com
+Entre na pasta do projeto:
 
-• On-line: https://meu-portifolio-silver-sun.reflex.run/
+```bash
+cd portfolio-reflex
+```
 
+### 2. Crie um ambiente virtual
 
-Desenvolvido por Marcus Vinicius Canet Miranda.
+```bash
+python -m venv .venv
+```
 
+### 3. Ative o ambiente virtual
+
+**Linux / macOS:**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows PowerShell:**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**Windows CMD:**
+
+```cmd
+.venv\Scripts\activate.bat
+```
+
+### 4. Atualize o pip
+
+```bash
+python -m pip install --upgrade pip
+```
+
+### 5. Instale as dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Execute a aplicação
+
+```bash
+reflex run
+```
+
+Após a inicialização, a aplicação estará disponível em:
+
+**http://localhost:3000**
+
+---
+
+## 🤝 Contato
+
+- **LinkedIn:** https://www.linkedin.com/in/marcus-o-dev/
+- **GitHub:** https://github.com/cntmarcus
+- **E-mail:** marcusviniciuscanet77@gmail.com
+- **Aplicação online:** https://meu-portifolio-silver-sun.reflex.run/
+
+---
+
+<div align="center">
+
+**Desenvolvido por Marcus Vinicius Canet Miranda.**
+
+</div>
