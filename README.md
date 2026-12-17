@@ -32,7 +32,7 @@ Pré-requisitos
    cd portfolio-reflex
    ```
 
-2. **Crie e ative um ambiente virtual no Python:**
+2. **Crie o ambiente virtual no Python pelo Terminal usando este código:**
    ```bash
    python -m venv .venv
     ```
