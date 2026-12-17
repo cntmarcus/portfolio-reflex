@@ -1,0 +1,31 @@
+.states
+*.db
+.web
+*.py[cod]
+assets/external/
+__pycache__/
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos gerados pelo Reflex (build e estados locais)
+.web/
+*.db
+*.sqlite
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Configurações de editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
